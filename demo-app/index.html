@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Demo Login Application</title>
+</head>
+<body>
+
+    <h1>Welcome to Demo Login</h1>
+
+    <form id="loginForm">
+        <label>Username:</label>
+        <input id="username" type="text">
+
+        <br><br>
+
+        <label>Password:</label>
+        <input id="password" type="password">
+
+        <br><br>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <p id="message"></p>
+
+    <script>
+        document.getElementById("loginForm")
+            .addEventListener("submit", function(event) {
+                event.preventDefault();
+
+                document.getElementById("message").textContent =
+                    "Demo login submitted successfully!";
+            });
+    </script>
+
+</body>
+</html>
